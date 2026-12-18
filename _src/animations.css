@@ -1,0 +1,38 @@
+/* イラスト：灰色で入り、止まってから色が入る（サイトと同じ決まり） */
+.ill img{object-fit:contain}
+.ill.in img{animation:ill-on .6s linear calc(var(--flow)*.85) both}
+@keyframes ill-on{from{filter:grayscale(1)}to{filter:grayscale(0)}}
+
+/* ロゴ：サイトのトップと同じ演出（site.css の ul-in / ul-bolt / ul-flicker / ul-hum を移植） */
+.ulogo{width:100%;height:auto;fill:var(--ink)}
+.ulogo .ul-a{fill:var(--con);--gc:var(--con);filter:drop-shadow(0 0 2px var(--gc)) drop-shadow(0 0 9px color-mix(in srgb,var(--gc) 65%,transparent)) drop-shadow(0 0 24px color-mix(in srgb,var(--gc) 40%,transparent))}
+.ulogo .ul-l{transform-box:fill-box;transform-origin:50% 100%}
+.play .ul-l{animation:ul-in .7s var(--e-out) calc(var(--t0) + var(--i)*55ms) both}
+.play .ul-a{animation:ul-bolt .8s cubic-bezier(.2,.9,.3,1) calc(var(--t0) + .5s) both}
+.idle .ul-a{animation:ul-flicker 6s steps(1) infinite,ul-hum 3.2s ease-in-out infinite}
+@keyframes ul-in{from{opacity:0;transform:translate(-55%,0) skewX(-12deg)}60%{opacity:1}to{opacity:1;transform:none}}
+@keyframes ul-bolt{0%{opacity:0;transform:translate(38%,-70%)}55%{opacity:1;transform:translate(-4%,6%)}70%{transform:none}78%{opacity:.25}86%{opacity:1}92%{opacity:.5}100%{opacity:1;transform:none}}
+@keyframes ul-flicker{0%,93%,100%{opacity:1}94%{opacity:.35}95%{opacity:1}96.5%{opacity:.5}97.5%{opacity:1}}
+@keyframes ul-hum{50%{filter:drop-shadow(0 0 3px var(--gc)) drop-shadow(0 0 13px color-mix(in srgb,var(--gc) 80%,transparent)) drop-shadow(0 0 32px color-mix(in srgb,var(--gc) 55%,transparent))}}
+
+/* 数字：0〜9 が回って止まる */
+.roll{overflow:hidden}
+.roll i{display:block;font:700 900px/900px "Space Grotesk",sans-serif;letter-spacing:-.04em;height:900px;color:var(--ink)}
+.roll .strip{transform:translateY(calc(-60px - var(--k)*900px))}
+.roll.in .strip{animation:roll 1.5s cubic-bezier(.16,1,.3,1) .55s both}
+@keyframes roll{from{transform:translateY(-60px)}}
+
+/* 需要と供給：線が伸びてから、差が点で埋まる */
+.chart.in .ln{stroke-dasharray:1;animation:draw 1.3s cubic-bezier(.65,0,.35,1) .7s both}
+.chart.in .gap{animation:wipe .9s cubic-bezier(.65,0,.35,1) 1.5s both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+
+.grow.in>*{animation:growy .9s cubic-bezier(.65,0,.35,1) .75s both;transform-origin:50% 0}
+@keyframes growy{from{transform:scaleY(0)}}
+
+.still *,.still{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+@media (prefers-reduced-motion:reduce){body{scroll-behavior:auto}}
+:root{--transition-horizontal:550ms;--transition-up:650ms;--transition-down:650ms;--transition-fade:400ms;--transition-zoom:600ms;--transition-mask:700ms;--transition-morph:1100ms;--step-duration:240ms}
