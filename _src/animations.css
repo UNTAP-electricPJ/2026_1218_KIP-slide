@@ -17,7 +17,7 @@
 
 /* 数字：0〜9 が回って止まる */
 .roll{overflow:hidden}
-.roll i{display:block;font:700 900px/900px "Space Grotesk",sans-serif;letter-spacing:-.04em;height:900px;color:var(--ink)}
+.roll i{display:block;font:700 700px/900px "Space Grotesk",sans-serif;letter-spacing:-.04em;height:900px;color:var(--ink)}
 .roll .strip{transform:translateY(calc(-60px - var(--k)*900px))}
 .roll.in .strip{animation:roll 1.5s cubic-bezier(.16,1,.3,1) .55s both}
 @keyframes roll{from{transform:translateY(-60px)}}
