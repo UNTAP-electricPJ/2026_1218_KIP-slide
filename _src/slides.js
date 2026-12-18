@@ -85,12 +85,12 @@ var CHOREOGRAPHY=[
  ['現状：仲間集まる','down',[['s-a']]],
  ['何する','up',[['s-b']]],
  ['ヒアリング','mask',[['conversation']]],
- ['何がしたい？','zoom',[['want2']]],
- ['アイデアを共に考える','horizontal',[['shared-goals'],['idea2']]],
- ['何が言いたい？','down',[['say2']]],
- ['これからも挑戦しようぜ','up',[['go2']]],
- ['そして共に刺激しあおう','horizontal',[['to2']]],
- ['4期生を成長させよう','zoom',[['grow2']]]
+ ['何がしたい？','zoom',[]],
+ ['アイデアを共に考える','horizontal',[['shared-goals']]],
+ ['何が言いたい？','down',[]],
+ ['これからも挑戦しようぜ','up',[]],
+ ['そして共に刺激しあおう','horizontal',[]],
+ ['4期生を成長させよう','zoom',[]]
 ];
 SLIDES.forEach(function(slide,i){var c=CHOREOGRAPHY[i];slide.title=c[0];slide.transition=c[1];slide.steps=c[2];});
 /* New official unDraw illustration; confined to previously unused space. */
@@ -99,7 +99,7 @@ SLIDES[14].steps.push(['office-collaboration']);
 /* Presenter revisions: keep a single light palette and a continuous story. */
 SLIDES[1].n=[T('minna',112,100,150,'皆さん、、',126),ill('questions',1080,300,700,520),T('pj1',112,370,150,'プロジェクト',126),T('pj2',112,550,150,'何していますか？',112)];
 SLIDES[1].title='皆さん、プロジェクト何していますか？';
-SLIDES[1].steps=[['pj1'],['pj2']];
+SLIDES[1].steps=[['pj1','pj2']];
 // No black dot entrance in the activity/solo scenes.
 [4,5].forEach(function(i){SLIDES[i].n=SLIDES[i].n.filter(function(n){return n.type!=='dot';});});
 SLIDES[4].steps=[];
