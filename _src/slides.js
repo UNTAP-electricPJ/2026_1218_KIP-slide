@@ -9,7 +9,7 @@ function C(k,cx,cy,html,fs,o){var n=T(k,0,0,Math.round(fs*1.2),html,fs,o);n.cx=c
 function dot(k,x,y,s,c,o){return {k:k,x:x,y:y,w:s,h:s,type:"dot",c:c,o:o==null?1:o};}
 function box(k,x,y,w,h,c,o,r){return {k:k,x:x,y:y,w:w,h:h,type:"box",c:c,o:o==null?1:o,r:r||0};}
 function ill(k,x,y,w,h,pin){return {k:k,x:x,y:y,w:w,h:h,type:"ill",src:"assets/"+k+".svg",o:1,pin:pin};}
-function photo(k,x,y){return {k:"ph-"+k,x:x,y:y,w:272,h:272,type:"photo",src:"assets/"+k+".jpg",o:1};}
+function photo(k,x,y){return {k:"ph-"+k,x:x,y:y,w:272,h:272,type:"photo",src:"assets/"+k+(k==="naka"?".png":".jpg"),o:1};}
 function sm(n){return '<span class="sm">'+n+'</span>';}
 function range(n,f){for(var a=[],i=0;i<n;i++)a.push(f(i));return a;}
 
