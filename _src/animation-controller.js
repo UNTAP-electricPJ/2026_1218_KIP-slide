@@ -3,7 +3,7 @@
   var animations=[], cleanups=[];
   function duration(kind){return reduced()?0:parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--transition-'+kind))||550;}
   var media=matchMedia('(prefers-reduced-motion: reduce)');
-  function reduced(){return matchMedia("(max-width:899px)").matches||media.matches||/[?&]still(?:[=&]|$)/.test(location.search)||document.documentElement.classList.contains('still');}
+  function reduced(){return media.matches||/[?&]still(?:[=&]|$)/.test(location.search)||document.documentElement.classList.contains('still');}
   function run(el,frames,options){
     if(reduced()||!el.animate)return null;
     var a=el.animate(frames,Object.assign({duration:550,easing:getComputedStyle(document.documentElement).getPropertyValue('--e-flow').trim(),fill:'both'},options));

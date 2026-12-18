@@ -12,11 +12,4 @@ html:not(.ready) #stage{display:none}
 .reading-member{width:180px;height:180px;object-fit:cover;border-radius:50%;box-shadow:0 0 0 6px #fff}
 .mission-line{display:block;height:100%;background:#FF5F00;transform-origin:50% 0;transform:scaleY(0)}
 .field{opacity:.16!important}
-@media(max-width:899px){
- #stage{display:none}#presentation{overflow:auto;padding:32px 20px;background:#F7F5F2;color:#0B1415}
- .ready .transcript{position:static;width:auto;height:auto;margin:0;padding:0;overflow:visible;clip-path:none;white-space:pre-line}
- .transcript h1{font-size:26px;line-height:1.25;letter-spacing:.005em;font-feature-settings:'palt';margin-bottom:28px}
- .transcript p,.transcript figure{margin:0 0 28px;word-break:auto-phrase;text-wrap:pretty}
- .transcript figure svg{width:100%;height:auto}
-}
 @media print{html,body{height:auto;overflow:visible}#presentation{position:static;padding:0}#stage{display:none}.ready .transcript,.transcript{display:block!important;position:static;clip-path:none;width:auto;height:auto;white-space:pre-line;break-after:page}.transcript [hidden]{display:block!important}}
