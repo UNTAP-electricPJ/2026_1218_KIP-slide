@@ -105,7 +105,7 @@ SLIDES[1].steps=[['pj1','pj2']];
 SLIDES[4].steps=[];
 // The orange field is one shared element: full bleed -> circle -> headline -> impact stamp.
 SLIDES[5].bg=BG;
-SLIDES[5].n=[{k:'impact-shape',x:0,y:0,w:1920,h:1080,type:'impact',c:ACC,r:0,o:1},C('solo-question',960,540,'ソロプレナー多くないか？',176)];
+SLIDES[5].n=[{k:'impact-shape',x:0,y:0,w:1920,h:1080,type:'impact',c:ACC,r:0,o:1},C('solo-question',960,540,'ソロプレナー多くないか？',112)];
 SLIDES[5].title='ソロプレナー多くないか？';SLIDES[5].steps=[];
 SLIDES[6].n=[{k:'impact-shape',x:560,y:210,w:800,h:800,type:'impact',c:ACC,r:400,o:1},C('top',960,105,'4期生内一番の団体で',104),C('take',960,610,'世界を獲る',150,{c:'#FFFFFF'})];
 SLIDES[6].title='4期生内一番の団体で、世界を獲る';SLIDES[6].transition='morph';SLIDES[6].steps=[['top'],['take']];SLIDES[6].impactStory=true;
