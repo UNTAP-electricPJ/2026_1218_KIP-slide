@@ -45,7 +45,7 @@ var SLIDES=[
  {bg:BG,n:[{k:"logo",x:142,y:250,w:1636.7,h:470.3,type:"logo",o:1},T("tag",140,800,76,"Waste nothing. Power everything.",64,{cls:"gm",ls:-2})]},
  {bg:BG,n:ONE.concat([].concat.apply([],range(7,function(i){return [dot("disc"+i,SPOT[i][0],SPOT[i][1],272,ACC),Object.assign(T("what"+i,SPOT[i][0]+92.5,SPOT[i][1]+61,150,"?",150,{cls:"g"}),{on:"disc"+i})];})),who(7,"sale,design"))},
  {bg:BG,n:range(7,function(i){return dot("disc"+i,SPOT[i][0]+4,SPOT[i][1]+4,264,ACC);}).concat(ONE,[].concat.apply([],range(8,function(i){return who(i);})))},
- {bg:BG,n:[ill("server-cluster",890,600,440,352.2),ill("factory",40,696,740,383.8,1),T("kuwashiku",114,80,142,"詳しく",120),box("split",820,280,2,800,INK,.18),
+ {bg:BG,n:[ill("server-cluster",1140,690,400,320.2),ill("factory",161,690,617,320,1),T("kuwashiku",114,80,142,"詳しく",120),box("split",820,280,2,730,INK,.18),
    T("la",120,300,42,"事業内容",36,{cls:"m",c:INK2}),T("ta",118,364,71,"使用されてないエネルギーを\n活用する",50),
    T("lb",880,300,42,"背景",36,{cls:"m",c:INK2}),T("tb",878,364,71,"急速な<b>AI</b>需要によってどんどんと\n電力の供給が間に合わないため",50),
    {k:"chart",x:822,y:640,w:1098,h:440,type:"chart",o:1,pin:1}]},
